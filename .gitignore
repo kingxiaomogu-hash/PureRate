@@ -1,0 +1,6 @@
+.DS_Store
+dist/PureRate.app/
+dist/dmg_staging/
+*.iconset/
+.build/
+.swiftpm/
